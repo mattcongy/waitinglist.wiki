@@ -12,4 +12,4 @@ _This parameter set the email number to check. If you have a huge mailbox with a
 
 `--verbose`
 
-_Display all information related to what the application is doing_
+_Display all information related to what the application is doing_ (**Default=false**)
